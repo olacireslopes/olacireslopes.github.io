@@ -11,6 +11,7 @@ ul {
     list-style-type: none;
     align-items: center;
     padding: 16px;
+    gap: 20px;
 }
 
 p {
@@ -20,6 +21,7 @@ p {
 a {
     color: #e2c799;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 h3 {
